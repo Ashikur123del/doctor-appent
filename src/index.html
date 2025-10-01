@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/src/output.css">
+</head>
+
+<body class="bg-slate-50 overflow-x-hidden">
+    <div class="cursor-dot hidden lg:block" id="cursor-dot"></div>
+    <div class="cursor-outline hidden lg:block" id="cursor-outline"></div>
+
+    <!-- Navigation  -->
+    <nav class="fixed top-0 w-full bg-slate-900/95 backdrop-blur-md z-50 shadow-lg transition-transform duration-300"
+        id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo  -->
+                <div class="flex-shrink-0">
+                    <div class="flex items-center space-x-3">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h1 class="text-white font-bold text-xl">Dr. Ralph Edwards</h1>
+                            <p class="text-cyan-400 text-xs">Neurologist</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu  -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home"
+                        class="nav-link text-white hover:text-cyan-400 transition-colors duration-300">Home</a>
+                    <a href="#about"
+                        class="nav-link text-slate-300 hover:text-cyan-400 transition-colors duration-300">About</a>
+                    <a href="#qualifications"
+                        class="nav-link text-slate-300 hover:text-cyan-400 transition-colors duration-300">Qualifications</a>
+                    <a href="#testimonials"
+                        class="nav-link text-slate-300 hover:text-cyan-400 transition-colors duration-300">Testimonials</a>
+                    <a href="#events"
+                        class="nav-link text-slate-300 hover:text-cyan-400 transition-colors duration-300">Events</a>
+                    <button
+                        class="bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300">
+                        <span>Contact Me</span>
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button  -->
+                <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu  -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-800 border-t border-slate-700">
+            <div class="px-4 py-6 space-y-4">
+                <a href="#home" class="block text-white hover:text-cyan-400 transition-colors py-2">Home</a>
+                <a href="#about" class="block text-slate-300 hover:text-cyan-400 transition-colors py-2">About</a>
+                <a href="#qualifications"
+                    class="block text-slate-300 hover:text-cyan-400 transition-colors py-2">Qualifications</a>
+                <a href="#testimonials"
+                    class="block text-slate-300 hover:text-cyan-400 transition-colors py-2">Testimonials</a>
+                <a href="#events" class="block text-slate-300 hover:text-cyan-400 transition-colors py-2">Events</a>
+                <button
+                    class="bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-6 py-3 rounded-lg font-semibold w-full">Contact
+                    Me</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section  -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden gradient-bg">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-cyan-500 rounded-full blur-3xl pulse-glow"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-blue-500 rounded-full blur-3xl pulse-glow"
+                style="animation-delay: 1s;"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Content  -->
+                <div class="text-white space-y-6">
+                    <div class="inline-block">
+                        <span
+                            class="px-4 py-2 bg-cyan-500/20 border border-cyan-500/50 rounded-full text-cyan-400 text-sm font-medium">
+                            <i class="fas fa-stethoscope mr-2"></i>Precision in Care, Excellence in Health
+                        </span>
+                    </div>
+                    <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                        <span class="text-gradient counter-text" data-target="27">27</span><span class="text-gradient">+
+                            Years</span><br>
+                        of Neurological<br>
+                        Excellence
+                    </h1>
+                    <p class="text-xl text-slate-300 leading-relaxed max-w-xl">
+                        Transforming lives through innovative neurological care. Where science meets compassion, and
+                        every patient's journey matters.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <button
+                            class="bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-8 py-4 rounded-lg font-bold text-lg hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                            <span>Book Appointment</span>
+                            <i class="fas fa-calendar-check ml-2"></i>
+                        </button>
+                        <button
+                            class="bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/20 transition-all duration-300">
+                            <span>Learn More</span>
+                            <i class="fas fa-arrow-down ml-2"></i>
+                        </button>
+                    </div>
+
+                    <!-- Stats  -->
+                    <div class="grid grid-cols-3 gap-6 pt-8">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-cyan-400 counter" data-target="27">0</div>
+                            <div class="text-sm text-slate-400 mt-1">Years Experience</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-cyan-400 counter" data-target="863">0</div>
+                            <div class="text-sm text-slate-400 mt-1">Happy Patients</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-cyan-400 counter" data-target="15">0</div>
+                            <div class="text-sm text-slate-400 mt-1">Awards Won</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image  -->
+                <div class="relative">
+                    <div class="relative z-10">
+                        <div class="floating-card">
+                            <img src="images/doctor1.jpg" alt="Dr. Ralph Edwards" class="rounded-2xl shadow-2xl w-full">
+                        </div>
+                    </div>
+                    <div class="absolute -top-6 -right-6 w-32 h-32 bg-cyan-500/20 rounded-full blur-2xl pulse-glow">
+                    </div>
+                    <div class="absolute -bottom-6 -left-6 w-40 h-40 bg-blue-500/20 rounded-full blur-2xl pulse-glow"
+                        style="animation-delay: 0.5s;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator  -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <div class="w-6 h-10 border-2 border-cyan-400 rounded-full flex justify-center">
+                <div class="w-1 h-3 bg-cyan-400 rounded-full mt-2 animate-scroll"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section  -->
+    <section id="about" class="relative py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div
+                class="bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl shadow-2xl overflow-hidden reveal-on-scroll">
+                <div class="grid md:grid-cols-2 gap-0">
+                    <!-- Image  -->
+                    <div class="relative h-96 md:h-auto">
+                        <img src="images/doctor2.jpg" alt="About Dr. Edwards" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-r from-slate-900/50 to-transparent"></div>
+                    </div>
+
+                    <!-- Content  -->
+                    <div class="p-8 md:p-12 text-white space-y-6">
+                        <div
+                            class="inline-block px-4 py-2 bg-cyan-500/20 border border-cyan-500/50 rounded-full text-cyan-400 text-sm font-medium">
+                            About Me
+                        </div>
+                        <h2 class="text-4xl md:text-5xl font-bold">
+                            Hello, I'm <span class="text-gradient">Dr. Ralph Edwards</span>
+                        </h2>
+                        <p class="text-slate-300 text-lg leading-relaxed">
+                            With over 27 years of dedicated practice in neurology, I've committed my career to advancing
+                            patient care through innovative treatments and compassionate service. My approach combines
+                            cutting-edge medical science with a deep understanding of each patient's unique needs.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed">
+                            Specializing in complex neurological disorders, I believe in treating not just the
+                            condition, but the whole person. Every patient deserves personalized care that addresses
+                            their physical, emotional, and mental well-being.
+                        </p>
+                        <div class="flex flex-wrap gap-4 pt-4">
+                            <button
+                                class="bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300">
+                                <span>Download CV</span>
+                                <i class="fas fa-download ml-2"></i>
+                            </button>
+                            <button
+                                class="bg-white/10 backdrop-blur-sm border-2 border-white/30 text-white px-6 py-3 rounded-lg font-semibold hover:bg-white/20 transition-all duration-300">
+                                <span>Send Message</span>
+                                <i class="fas fa-envelope ml-2"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Team Section  -->
+    <section class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span
+                    class="inline-block px-4 py-2 bg-cyan-500/10 border border-cyan-500/30 rounded-full text-cyan-600 text-sm font-medium mb-4">
+                    Our Team
+                </span>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Meet Our Specialists</h2>
+                <p class="text-slate-600 text-lg max-w-2xl mx-auto">
+                    A dedicated team of experienced neurologists committed to your health and well-being
+                </p>
+            </div>
+
+            <div class="reveal-on-scroll">
+                <div class="carousel-container" id="doctorCarousel">
+                    <div class="carousel-track" id="doctorTrack">
+                        <!-- Doctor Card 1  -->
+                        <div class="carousel-slide px-4">
+                            <div
+                                class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group">
+                                <div class="relative overflow-hidden">
+                                    <img src="images/slidD.jpg" alt="Dr. John Doe"
+                                        class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                        <div class="text-white">
+                                            <p class="text-sm mb-2">Specialization</p>
+                                            <p class="font-semibold">Pediatric Neurology</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-2xl font-bold text-slate-900 mb-2">Dr. John Doe</h3>
+                                    <p class="text-cyan-600 font-medium mb-4">Senior Neurologist</p>
+                                    <div class="flex space-x-3">
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fas fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Doctor Card 2  -->
+                        <div class="carousel-slide px-4">
+                            <div
+                                class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group">
+                                <div class="relative overflow-hidden">
+                                    <img src="images/slidD1.jpg" alt="Dr. Sarah Lee"
+                                        class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                        <div class="text-white">
+                                            <p class="text-sm mb-2">Specialization</p>
+                                            <p class="font-semibold">Cardiovascular Health</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-2xl font-bold text-slate-900 mb-2">Dr. Sarah Lee</h3>
+                                    <p class="text-cyan-600 font-medium mb-4">Cardiologist</p>
+                                    <div class="flex space-x-3">
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fas fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Doctor Card 3  -->
+                        <div class="carousel-slide px-4">
+                            <div
+                                class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group">
+                                <div class="relative overflow-hidden">
+                                    <img src="images/sildD2.jpg" alt="Dr. Michael Smith"
+                                        class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                        <div class="text-white">
+                                            <p class="text-sm mb-2">Specialization</p>
+                                            <p class="font-semibold">Skin & Aesthetic Care</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-2xl font-bold text-slate-900 mb-2">Dr. Michael Smith</h3>
+                                    <p class="text-cyan-600 font-medium mb-4">Dermatologist</p>
+                                    <div class="flex space-x-3">
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fas fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Doctor Card 4  -->
+                        <div class="carousel-slide px-4">
+                            <div
+                                class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden group">
+                                <div class="relative overflow-hidden">
+                                    <img src="images/slidD3.jpg" alt="Dr. Emily Chen"
+                                        class="w-full h-80 object-cover transform group-hover:scale-110 transition-transform duration-500">
+                                    <div
+                                        class="absolute inset-0 bg-gradient-to-t from-slate-900/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+                                        <div class="text-white">
+                                            <p class="text-sm mb-2">Specialization</p>
+                                            <p class="font-semibold">Child Healthcare</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-2xl font-bold text-slate-900 mb-2">Dr. Emily Chen</h3>
+                                    <p class="text-cyan-600 font-medium mb-4">Pediatrician</p>
+                                    <div class="flex space-x-3">
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-linkedin-in"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fab fa-twitter"></i>
+                                        </a>
+                                        <a href="#"
+                                            class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                                            <i class="fas fa-envelope"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Buttons  -->
+                <div class="flex justify-center space-x-4 mt-8">
+                    <button onclick="moveCarousel('doctor', -1)"
+                        class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button onclick="moveCarousel('doctor', 1)"
+                        class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <!-- Dots Indicator  -->
+                <div class="flex justify-center space-x-2 mt-6" id="doctorDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications Section  -->
+    <section id="qualifications" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal-on-scroll">
+                <span
+                    class="inline-block px-4 py-2 bg-cyan-500/10 border border-cyan-500/30 rounded-full text-cyan-600 text-sm font-medium mb-4">
+                    Credentials
+                </span>
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Qualifications & Awards</h2>
+                <p class="text-slate-600 text-lg max-w-2xl mx-auto">
+                    A lifetime of dedication to medical excellence and continuous learning
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8 reveal-on-scroll">
+                    <div class="timeline-item">
+                        <div class="timeline-dot">
+                        </div>
+                        <div class="pl-4">
+                            <span class="text-cyan-600 font-semibold text-sm">2016 - 2021</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-2 mb-1">Bachelor of Medicine & Surgery (MBBS)
+                            </h3>
+                            <p class="text-cyan-600 font-medium mb-2">Oxford University</p>
+                            <p class="text-slate-600">
+                                Comprehensive medical training with focus on neurological sciences and patient care
+                                excellence.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="pl-4">
+                            <span class="text-cyan-600 font-semibold text-sm">2014 - 2016</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-2 mb-1">Master of Neuroscience</h3>
+                            <p class="text-cyan-600 font-medium mb-2">Cambridge University</p>
+                            <p class="text-slate-600">
+                                Advanced studies in neurological disorders, brain imaging, and innovative treatment
+                                methodologies.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="pl-4">
+                            <span class="text-cyan-600 font-semibold text-sm">2012 - 2014</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-2 mb-1">Bachelor of Science in Biology</h3>
+                            <p class="text-cyan-600 font-medium mb-2">Harvard University</p>
+                            <p class="text-slate-600">
+                                Foundation in biological sciences with emphasis on human anatomy and physiology.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="pl-4">
+                            <span class="text-cyan-600 font-semibold text-sm">2010 - 2012</span>
+                            <h3 class="text-xl font-bold text-slate-900 mt-2 mb-1">Medical Research Fellowship</h3>
+                            <p class="text-cyan-600 font-medium mb-2">Johns Hopkins University</p>
+                            <p class="text-slate-600">
+                                Research focused on neurodegenerative diseases and innovative treatment approaches.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Awards Grid  -->
+                <div class="grid grid-cols-2 gap-6 reveal-on-scroll">
+                    <div
+                        class="bg-gradient-to-br from-slate-50 to-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center text-white text-2xl mb-4">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Lasker Award</h4>
+                        <p class="text-slate-600 text-sm">Medical Research Excellence</p>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-br from-slate-50 to-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center text-white text-2xl mb-4">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Nobel Prize</h4>
+                        <p class="text-slate-600 text-sm">Neuroscience Innovation</p>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-br from-slate-50 to-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center text-white text-2xl mb-4">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Excellence Trophy</h4>
+                        <p class="text-slate-600 text-sm">Patient Care Quality</p>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-br from-slate-50 to-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center text-white text-2xl mb-4">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Lifetime Achievement</h4>
+                        <p class="text-slate-600 text-sm">Medical Association Honor</p>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-br from-slate-50 to-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center text-white text-2xl mb-4">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Board Certification</h4>
+                        <p class="text-slate-600 text-sm">American Board of Neurology</p>
+                    </div>
+
+                    <div
+                        class="bg-gradient-to-br from-slate-50 to-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-2">
+                        <div
+                            class="w-16 h-16 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center text-white text-2xl mb-4">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h4 class="text-lg font-bold text-slate-900 mb-2">Research Grant</h4>
+                        <p class="text-slate-600 text-sm">NIH Innovation Award</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Section  -->
+    <section class="py-20 bg-gradient-to-br from-slate-900 to-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center reveal-on-scroll">
+                <!-- Book Image  -->
+                <div class="relative">
+                    <div class="book-3d">
+                        <img src="images/doctor5.jpg" alt="The Highly Sensitive Person" class="rounded-lg shadow-2xl">
+                    </div>
+                </div>
+
+                <!-- Book Content  -->
+                <div class="text-white space-y-6">
+                    <span
+                        class="inline-block px-4 py-2 bg-cyan-500/20 border border-cyan-500/50 rounded-full text-cyan-400 text-sm font-medium">
+                        Featured Publication
+                    </span>
+                    <h2 class="text-4xl md:text-5xl font-bold">The Highly Sensitive Person</h2>
+                    <p class="text-slate-300 text-lg leading-relaxed">
+                        Are you easily overwhelmed by such things as bright lights, strong smells, coarse fabrics, or
+                        sirens nearby? This groundbreaking book explores the science behind sensory sensitivity.
+                    </p>
+
+                    <div class="flex items-center space-x-4 py-4">
+                        <img src="images/elderly-man-walking-confidently.jpg" alt="Author"
+                            class="w-14 h-14 rounded-full border-2 border-cyan-400">
+                        <div>
+                            <p class="text-sm text-slate-400">Written by</p>
+                            <p class="font-semibold text-lg">Dr. Ralph Edwards</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <div
+                                class="flex-shrink-0 w-6 h-6 bg-cyan-500 rounded-full flex items-center justify-center mt-1">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">Your trait is normal</h4>
+                                <p class="text-slate-300">Understanding sensory processing sensitivity and how it
+                                    affects daily life and relationships.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-3">
+                            <div
+                                class="flex-shrink-0 w-6 h-6 bg-cyan-500 rounded-full flex items-center justify-center mt-1">
+                                <i class="fas fa-check text-white text-xs"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-lg mb-1">Evidence-based insights</h4>
+                                <p class="text-slate-300">Research-backed strategies for managing overwhelming
+                                    situations and thriving with sensitivity.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button
+                        class="bg-gradient-to-r from-cyan-500 to-blue-500 text-white px-8 py-4 rounded-lg font-bold hover:shadow-2xl hover:scale-105 transition-all duration-300 mt-6">
+                        <span>Get the Book</span>
+                        <i class="fas fa-book ml-2"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section  -->
+    <section id="testimonials" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 items-center">
+                <div class="reveal-on-scroll">
+                    <span
+                        class="inline-block px-4 py-2 bg-cyan-500/10 border border-cyan-500/30 rounded-full text-cyan-600 text-sm font-medium mb-4">
+                        Success Stories
+                    </span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                        <span class="text-gradient counter" data-target="863">0</span>+ Patients
+                    </h2>
+                    <p class="text-slate-600 text-lg mb-8">
+                        Real stories from real people whose lives have been transformed through dedicated care.
+                    </p>
+
+                    <!-- Navigation Buttons  -->
+                    <div class="flex space-x-4">
+                        <button onclick="moveCarousel('testimonial', -1)"
+                            class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                            <i class="fas fa-arrow-left"></i>
+                        </button>
+                        <button onclick="moveCarousel('testimonial', 1)"
+                            class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Testimonials Slider  -->
+                <div class="md:col-span-2 reveal-on-scroll">
+                    <div class="carousel-container" id="testimonialCarousel">
+                        <div class="carousel-track" id="testimonialTrack">
+                            <div class="carousel-slide px-4">
+                                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                                    <div class="flex items-center mb-6">
+                                        <div class="flex text-yellow-400 text-xl">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <p class="text-slate-700 text-lg leading-relaxed mb-6">
+                                        "Dr. Edwards changed my life. After years of struggling with chronic migraines,
+                                        his innovative treatment approach finally gave me relief. His compassion and
+                                        expertise are unmatched."
+                                    </p>
+                                    <div class="flex items-center">
+                                        <img src="images/doctor6.jpg" alt="Patient" class="w-14 h-14 rounded-full mr-4">
+                                        <div>
+                                            <h4 class="font-bold text-slate-900">Sarah Johnson</h4>
+                                            <p class="text-slate-600 text-sm">Migraine Patient</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 2  -->
+                            <div class="carousel-slide px-4">
+                                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                                    <div class="flex items-center mb-6">
+                                        <div class="flex text-yellow-400 text-xl">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <p class="text-slate-700 text-lg leading-relaxed mb-6">
+                                        "The level of care and attention I received was extraordinary. Dr. Edwards took
+                                        the time to understand my condition and created a personalized treatment plan
+                                        that worked perfectly."
+                                    </p>
+                                    <div class="flex items-center">
+                                        <img src="images/doctor6.jpg" alt="Patient" class="w-14 h-14 rounded-full mr-4">
+                                        <div>
+                                            <h4 class="font-bold text-slate-900">Michael Chen</h4>
+                                            <p class="text-slate-600 text-sm">Neurological Patient</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial 3  -->
+                            <div class="carousel-slide px-4">
+                                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                                    <div class="flex items-center mb-6">
+                                        <div class="flex text-yellow-400 text-xl">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                    <p class="text-slate-700 text-lg leading-relaxed mb-6">
+                                        "Professional, knowledgeable, and genuinely caring. Dr. Edwards and his team
+                                        provided exceptional support throughout my recovery journey. Highly
+                                        recommended!"
+                                    </p>
+                                    <div class="flex items-center">
+                                        <img src="/placeholder.svg?height=60&width=60" alt="Patient"
+                                            class="w-14 h-14 rounded-full mr-4">
+                                        <div>
+                                            <h4 class="font-bold text-slate-900">Emma Williams</h4>
+                                            <p class="text-slate-600 text-sm">Recovery Patient</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dots Indicator  -->
+                    <div class="flex justify-center space-x-2 mt-8" id="testimonialDots"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section  -->
+    <section id="events" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 reveal-on-scroll">
+                <div>
+                    <span
+                        class="inline-block px-4 py-2 bg-cyan-500/10 border border-cyan-500/30 rounded-full text-cyan-600 text-sm font-medium mb-4">
+                        Upcoming Events
+                    </span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Latest Events & Shows</h2>
+                    <p class="text-slate-600 text-lg max-w-2xl">
+                        Join us for educational seminars, medical conferences, and community health events
+                    </p>
+                </div>
+
+                <div class="flex space-x-4 mt-6 md:mt-0">
+                    <button onclick="moveCarousel('event', -1)"
+                        class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                        <i class="fas fa-arrow-left"></i>
+                    </button>
+                    <button onclick="moveCarousel('event', 1)"
+                        class="w-12 h-12 bg-white rounded-full shadow-lg flex items-center justify-center text-slate-600 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="reveal-on-scroll">
+                <div class="carousel-container" id="eventCarousel">
+                    <div class="carousel-track" id="eventTrack">
+                        <div class="carousel-slide px-4">
+                            <div
+                                class="bg-gradient-to-br from-slate-50 to-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex gap-6">
+                                <div
+                                    class="flex-shrink-0 w-24 h-24 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-2xl flex flex-col items-center justify-center text-white">
+                                    <div class="text-3xl font-bold">15</div>
+                                    <div class="text-sm">OCT 2025</div>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center text-sm text-slate-500 mb-3 space-x-4">
+                                        <span class="flex items-center">
+                                            <i class="far fa-clock mr-2 text-cyan-600"></i>
+                                            10:00 AM - 4:00 PM
+                                        </span>
+                                        <span class="flex items-center">
+                                            <i class="far fa-comment mr-2 text-cyan-600"></i>
+                                            125 Comments
+                                        </span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-slate-900 mb-3">BMA Medical Conference</h3>
+                                    <p class="text-slate-600 mb-4">
+                                        Join leading neurologists for a comprehensive discussion on the latest advances
+                                        in neurological care and treatment methodologies.
+                                    </p>
+                                    <button class="text-cyan-600 font-semibold hover:text-cyan-700 transition-colors">
+                                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-slide px-4">
+                            <div
+                                class="bg-gradient-to-br from-slate-50 to-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex gap-6">
+                                <div
+                                    class="flex-shrink-0 w-24 h-24 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-2xl flex flex-col items-center justify-center text-white">
+                                    <div class="text-3xl font-bold">22</div>
+                                    <div class="text-sm">OCT 2025</div>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center text-sm text-slate-500 mb-3 space-x-4">
+                                        <span class="flex items-center">
+                                            <i class="far fa-clock mr-2 text-cyan-600"></i>
+                                            2:00 PM - 6:00 PM
+                                        </span>
+                                        <span class="flex items-center">
+                                            <i class="far fa-comment mr-2 text-cyan-600"></i>
+                                            89 Comments
+                                        </span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-slate-900 mb-3">CESR Seminar for SAS Doctors</h3>
+                                    <p class="text-slate-600 mb-4">
+                                        Specialized training seminar focusing on Certificate of Eligibility for
+                                        Specialist Registration for SAS grade doctors.
+                                    </p>
+                                    <button class="text-cyan-600 font-semibold hover:text-cyan-700 transition-colors">
+                                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="carousel-slide px-4">
+                            <div
+                                class="bg-gradient-to-br from-slate-50 to-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 flex gap-6">
+                                <div
+                                    class="flex-shrink-0 w-24 h-24 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-2xl flex flex-col items-center justify-center text-white">
+                                    <div class="text-3xl font-bold">05</div>
+                                    <div class="text-sm">NOV 2025</div>
+                                </div>
+                                <div class="flex-1">
+                                    <div class="flex items-center text-sm text-slate-500 mb-3 space-x-4">
+                                        <span class="flex items-center">
+                                            <i class="far fa-clock mr-2 text-cyan-600"></i>
+                                            9:00 AM - 5:00 PM
+                                        </span>
+                                        <span class="flex items-center">
+                                            <i class="far fa-comment mr-2 text-cyan-600"></i>
+                                            203 Comments
+                                        </span>
+                                    </div>
+                                    <h3 class="text-2xl font-bold text-slate-900 mb-3">Neuroscience Innovation Summit
+                                    </h3>
+                                    <p class="text-slate-600 mb-4">
+                                        Explore cutting-edge research and innovative treatment approaches in modern
+                                        neuroscience and patient care.
+                                    </p>
+                                    <button class="text-cyan-600 font-semibold hover:text-cyan-700 transition-colors">
+                                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flex justify-center space-x-2 mt-8" id="eventDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section  -->
+    <section class="py-20 bg-gradient-to-br from-cyan-600 to-blue-700 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal-on-scroll">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">
+                Ready to Start Your Journey to Better Health?
+            </h2>
+            <p class="text-xl text-cyan-50 mb-8 max-w-2xl mx-auto">
+                Schedule a consultation today and experience the difference that personalized, compassionate care can
+                make.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="openModal()"
+                    class="bg-white text-cyan-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-slate-100 transition-all duration-300 transform hover:scale-105 shadow-xl">
+                    <i class="fas fa-calendar-check mr-2"></i>
+                    Book Appointment
+                </button>
+                <!-- Modal -->
+                <div id="appointmentModal"
+                    class="fixed inset-0 bg-black/50 flex items-center justify-center hidden z-50">
+                    <div class="bg-white rounded-xl shadow-xl w-full max-w-md p-6 relative text-left">
+                        <!-- Close Button -->
+                        <button onclick="closeModal()"
+                            class="absolute top-3 right-3 text-gray-600 hover:text-red-500 text-2xl font-bold">&times;</button>
+
+                        <h2 class="text-2xl font-bold mb-4 text-cyan-600">Book Your Appointment</h2>
+                        <form class="space-y-4">
+                            <div>
+                                <label class="block text-gray-700 mb-1">Full Name</label>
+                                <input type="text"
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-cyan-500 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 mb-1">Email</label>
+                                <input type="email"
+                                    class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-cyan-500 outline-none">
+                            </div>
+                            <div>
+
+                                <div class="relative max-w-sm">
+                                    <div
+                                        class="absolute inset-y-0 start-0 flex items-center ps-3.5 pointer-events-none">
+                                        <svg class="w-4 h-4 text-gray-500 dark:text-gray-400" aria-hidden="true"
+                                            xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                                            <path
+                                                d="M20 4a2 2 0 0 0-2-2h-2V1a1 1 0 0 0-2 0v1h-3V1a1 1 0 0 0-2 0v1H6V1a1 1 0 0 0-2 0v1H2a2 2 0 0 0-2 2v2h20V4ZM0 18a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8H0v10Zm5-8h10a1 1 0 0 1 0 2H5a1 1 0 0 1 0-2Z" />
+                                        </svg>
+                                    </div>
+                                    <input datepicker id="default-datepicker" type="text"
+                                        class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full ps-10 p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500"
+                                        placeholder="Select date">
+                                </div>
+
+                            </div>
+                            <button type="submit"
+                                class="w-full bg-cyan-600 text-white py-2 rounded-lg font-semibold hover:bg-cyan-700 transition">Confirm</button>
+                        </form>
+                    </div>
+                </div>
+
+                <button
+                    class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-cyan-600 transition-all duration-300 transform hover:scale-105">
+                    <i class="fas fa-phone mr-2"></i>
+                    Call Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer  -->
+    <footer class="bg-slate-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="md:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div
+                            class="w-12 h-12 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-full flex items-center justify-center">
+                            <i class="fas fa-brain text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">Dr. Ralph Edwards</h3>
+                            <p class="text-cyan-400 text-xs">Neurologist</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 mb-6">
+                        Dedicated to providing exceptional neurological care with compassion and expertise.
+                    </p>
+                    <div class="flex space-x-3">
+                        <a href="#"
+                            class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center text-slate-400 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center text-slate-400 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center text-slate-400 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 bg-slate-800 rounded-full flex items-center justify-center text-slate-400 hover:bg-cyan-500 hover:text-white transition-all duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links  -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#about" class="text-slate-400 hover:text-cyan-400 transition-colors">About</a></li>
+                        <li><a href="#qualifications"
+                                class="text-slate-400 hover:text-cyan-400 transition-colors">Qualifications</a></li>
+                        <li><a href="#testimonials"
+                                class="text-slate-400 hover:text-cyan-400 transition-colors">Testimonials</a></li>
+                        <li><a href="#events" class="text-slate-400 hover:text-cyan-400 transition-colors">Events</a>
+                        </li>
+                        <li><a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services  -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Neurological
+                                Consultation</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Brain Imaging</a>
+                        </li>
+                        <li><a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Treatment Plans</a>
+                        </li>
+                        <li><a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Follow-up Care</a>
+                        </li>
+                        <li><a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Emergency
+                                Services</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info  -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Contact Info</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-cyan-400 mt-1 mr-3"></i>
+                            <span class="text-slate-400">4517 Washington Ave.<br>Manchester, Kentucky 39495</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone text-cyan-400 mr-3"></i>
+                            <span class="text-slate-400">+1 (555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-cyan-400 mr-3"></i>
+                            <span class="text-slate-400">info@dredwards.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <!-- 
+             Bottom Footer  -->
+            <div class="border-t border-slate-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-slate-400 text-sm mb-4 md:mb-0">
+                        © 2025 Dr. Ralph Edwards. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6 text-sm">
+                        <a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Terms of Service</a>
+                        <a href="#" class="text-slate-400 hover:text-cyan-400 transition-colors">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
