@@ -1,204 +1,132 @@
-// ================== Custom Cursor ==================
-const cursorDot = document.getElementById('cursor-dot');
-const cursorOutline = document.getElementById('cursor-outline');
 
-document.addEventListener('mousemove', (e) => {
-  if (cursorDot && cursorOutline) {
-    cursorDot.style.left = e.clientX + 'px';
-    cursorDot.style.top = e.clientY + 'px';
-    cursorOutline.style.left = e.clientX + 'px';
-    cursorOutline.style.top = e.clientY + 'px';
-  }
-});
 
-// ================== Mobile Menu ==================
-const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-const mobileMenu = document.getElementById('mobile-menu');
+  // ================== Scroll Reveal ==================
+  const revealElements = document.querySelectorAll('.reveal-on-scroll');
+  const revealOnScroll = () => {
+    revealElements.forEach(element => {
+      const elementTop = element.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+      if (elementTop < windowHeight - 100) {
+        element.classList.add('revealed');
+      }
+    });
+  };
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
 
-if (mobileMenuBtn && mobileMenu) {
-  mobileMenuBtn.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
+  // ================== Counter Animation ==================
+  const counters = document.querySelectorAll('.counter');
+  let counterAnimated = false;
+
+  const animateCounters = () => {
+    if (counterAnimated) return;
+    counters.forEach(counter => {
+      const target = parseInt(counter.getAttribute('data-target'));
+      const duration = 2000;
+      const increment = target / (duration / 16);
+      let current = 0;
+      const updateCounter = () => {
+        current += increment;
+        if (current < target) {
+          counter.textContent = Math.floor(current);
+          requestAnimationFrame(updateCounter);
+        } else {
+          counter.textContent = target;
+        }
+      };
+      updateCounter();
+    });
+    counterAnimated = true;
+  };
+
+  const checkCounters = () => {
+    const firstCounter = counters[0];
+    if (firstCounter) {
+      const counterTop = firstCounter.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+      if (counterTop < windowHeight - 100) animateCounters();
+    }
+  };
+  window.addEventListener('scroll', checkCounters);
+  checkCounters();
+
+  // ================== Swiper Carousels ==================
+  const doctorSwiper = new Swiper('#doctorSwiper', {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 20,
+    autoplay: { delay: 4000, disableOnInteraction: false },
+    pagination: { el: '.swiper-pagination', clickable: true },
+    breakpoints: {
+      768: { slidesPerView: 2, spaceBetween: 30 },
+      1024: { slidesPerView: 3, spaceBetween: 40 },
+    },
   });
 
-  const mobileLinks = mobileMenu.querySelectorAll('a');
-  mobileLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.add('hidden');
+  const eventSwiper = new Swiper('#eventSwiper', {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 20,
+    autoplay: { delay: 4000, disableOnInteraction: false },
+    pagination: { el: '.swiper-pagination', clickable: true },
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    breakpoints: {
+      768: { slidesPerView: 2, spaceBetween: 30 },
+      1024: { slidesPerView: 3, spaceBetween: 40 },
+    },
+  });
+
+  const testimonialSwiper = new Swiper('#testimonialSwiper', {
+    loop: true,
+    slidesPerView: 1,
+    spaceBetween: 20,
+    autoplay: { delay: 4000, disableOnInteraction: false },
+    pagination: { el: '.swiper-pagination', clickable: true },
+  });
+
+
+
+
+    const cursorDot = document.getElementById('cursor-dot');
+  const cursorOutline = document.getElementById('cursor-outline');
+
+  let mouseX = 0;
+  let mouseY = 0;
+  let outlineX = 0;
+  let outlineY = 0;
+
+  const delay = 8; // smoothness
+
+  document.addEventListener('mousemove', (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+
+    // dot follows immediately
+    cursorDot.style.left = mouseX + 'px';
+    cursorDot.style.top = mouseY + 'px';
+  });
+
+  function animateOutline() {
+    outlineX += (mouseX - outlineX) / delay;
+    outlineY += (mouseY - outlineY) / delay;
+    cursorOutline.style.left = outlineX + 'px';
+    cursorOutline.style.top = outlineY + 'px';
+    requestAnimationFrame(animateOutline);
+  }
+  animateOutline();
+
+  // Optional: scale cursor when hovering clickable elements
+  const hoverElements = document.querySelectorAll('a, button, .swiper-slide');
+  hoverElements.forEach(el => {
+    el.addEventListener('mouseenter', () => {
+      cursorDot.style.transform = 'translate(-50%, -50%) scale(2)';
+      cursorOutline.style.transform = 'translate(-50%, -50%) scale(1.5)';
+    });
+    el.addEventListener('mouseleave', () => {
+      cursorDot.style.transform = 'translate(-50%, -50%) scale(1)';
+      cursorOutline.style.transform = 'translate(-50%, -50%) scale(1)';
     });
   });
-}
-
-// ================== Scroll Reveal ==================
-const revealElements = document.querySelectorAll('.reveal-on-scroll');
-
-const revealOnScroll = () => {
-  revealElements.forEach(element => {
-    const elementTop = element.getBoundingClientRect().top;
-    const windowHeight = window.innerHeight;
-    if (elementTop < windowHeight - 100) {
-      element.classList.add('revealed');
-    }
-  });
-};
-window.addEventListener('scroll', revealOnScroll);
-revealOnScroll();
-
-// ================== Counter Animation ==================
-const counters = document.querySelectorAll('.counter');
-let counterAnimated = false;
-
-const animateCounters = () => {
-  if (counterAnimated) return;
-  counters.forEach(counter => {
-    const target = parseInt(counter.getAttribute('data-target'));
-    const duration = 2000;
-    const increment = target / (duration / 16);
-    let current = 0;
-
-    const updateCounter = () => {
-      current += increment;
-      if (current < target) {
-        counter.textContent = Math.floor(current);
-        requestAnimationFrame(updateCounter);
-      } else {
-        counter.textContent = target;
-      }
-    };
-    updateCounter();
-  });
-  counterAnimated = true;
-};
-
-const checkCounters = () => {
-  const firstCounter = counters[0];
-  if (firstCounter) {
-    const counterTop = firstCounter.getBoundingClientRect().top;
-    const windowHeight = window.innerHeight;
-    if (counterTop < windowHeight - 100) {
-      animateCounters();
-    }
-  }
-};
-window.addEventListener('scroll', checkCounters);
-checkCounters();
-
-// ================== Carousel System ==================
-const carousels = {
-  doctor: { currentIndex: 0, totalSlides: 4 },
-  testimonial: { currentIndex: 0, totalSlides: 3 },
-  event: { currentIndex: 0, totalSlides: 3 }
-};
-
-function initCarousel(type) {
-  const track = document.getElementById(`${type}Track`);
-  const dotsContainer = document.getElementById(`${type}Dots`);
-  if (!track || !dotsContainer) return;
-
-  // Clear old dots
-  dotsContainer.innerHTML = "";
-
-  // Create dots
-  for (let i = 0; i < carousels[type].totalSlides; i++) {
-    const dot = document.createElement('div');
-    dot.className = 'w-2 h-2 rounded-full transition-all duration-300 cursor-pointer';
-    dot.style.backgroundColor = i === 0 ? '#06b6d4' : '#cbd5e1';
-    dot.onclick = () => goToSlide(type, i);
-    dotsContainer.appendChild(dot);
-  }
-
-  // Auto-scroll
-  setInterval(() => {
-    moveCarousel(type, 1);
-  }, 5000);
-}
-
-function moveCarousel(type, direction) {
-  const carousel = carousels[type];
-  carousel.currentIndex += direction;
-
-  if (carousel.currentIndex < 0) {
-    carousel.currentIndex = carousel.totalSlides - 1;
-  } else if (carousel.currentIndex >= carousel.totalSlides) {
-    carousel.currentIndex = 0;
-  }
-
-  updateCarousel(type);
-}
-
-function goToSlide(type, index) {
-  carousels[type].currentIndex = index;
-  updateCarousel(type);
-}
-
-function updateCarousel(type) {
-  const track = document.getElementById(`${type}Track`);
-  const dotsContainer = document.getElementById(`${type}Dots`);
-  const carousel = carousels[type];
-  if (!track) return;
-
-  // Slides to show
-  let slidesToShow = 1;
-  if (type === 'doctor') {
-    if (window.innerWidth >= 1024) slidesToShow = 3;
-    else if (window.innerWidth >= 768) slidesToShow = 2;
-  } else {
-    // testimonial & event সবসময় single করে যাবে (mobile responsive safe)
-    slidesToShow = 1;
-  }
-
-  const slideWidth = 100 / slidesToShow;
-  const offset = -carousel.currentIndex * slideWidth;
-  track.style.transform = `translateX(${offset}%)`;
-
-  // Update dots
-  if (dotsContainer) {
-    const dots = dotsContainer.children;
-    for (let i = 0; i < dots.length; i++) {
-      dots[i].style.backgroundColor = i === carousel.currentIndex ? '#06b6d4' : '#cbd5e1';
-      dots[i].style.width = i === carousel.currentIndex ? '2rem' : '0.5rem';
-    }
-  }
-}
-
-// Initialize all carousels
-initCarousel('doctor');
-initCarousel('testimonial');
-initCarousel('event');
-
-// Update carousel on window resize
-window.addEventListener('resize', () => {
-  updateCarousel('doctor');
-  updateCarousel('testimonial');
-  updateCarousel('event');
-});
-
-// ================== Active Navigation Link ==================
-const sections = document.querySelectorAll('section[id]');
-const navLinks = document.querySelectorAll('.nav-link');
-
-window.addEventListener('scroll', () => {
-  let current = '';
-  sections.forEach(section => {
-    const sectionTop = section.offsetTop;
-    if (window.pageYOffset >= sectionTop - 200) {
-      current = section.getAttribute('id');
-    }
-  });
-
-  navLinks.forEach(link => {
-    link.classList.remove('text-white');
-    link.classList.add('text-slate-300');
-    if (link.getAttribute('href') === `#${current}`) {
-      link.classList.remove('text-slate-300');
-      link.classList.add('text-white');
-    }
-  });
-});
-
-// ================== Modal ==================
-function openModal() {
-  document.getElementById('appointmentModal').classList.remove('hidden');
-}
-function closeModal() {
-  document.getElementById('appointmentModal').classList.add('hidden');
-}

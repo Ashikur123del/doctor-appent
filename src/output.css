@@ -1506,30 +1506,6 @@
 .book-3d:hover {
   transform: rotateY(-5deg) rotateX(5deg);
 }
-.carousel-container {
-  position: relative;
-  overflow: hidden;
-}
-.carousel-track {
-  display: flex;
-  transition: transform 0.5s ease-in-out;
-  white-space: nowrap;
-}
-.carousel-slide {
-  min-width: 40%;
-  flex-shrink: 0;
-  box-sizing: border-box;
-}
-@media (min-width: 768px) {
-  .carousel-slide {
-    min-width: 50%;
-  }
-}
-@media (min-width: 1024px) {
-  .carousel-slide {
-    min-width: 33.333%;
-  }
-}
 @property --tw-translate-x {
   syntax: "*";
   inherits: false;
